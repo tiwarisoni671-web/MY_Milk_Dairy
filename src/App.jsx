@@ -8,12 +8,16 @@ import Contact from './Components/Contact'
 import LoginForm from './Components/Login'
 import RegistrationForm from './Components/Registration'
 import Loader from './Components/Loader'
+import ScrollToTop from './Components/ScrollToTop'
+import FloatingContact from './Components/FloatingContact'
 
 function App() {
   return(
     <>
     <Navbar />
     <Loader />
+    <ScrollToTop />
+    <FloatingContact />
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/about" element={<About />} />
